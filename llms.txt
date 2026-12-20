@@ -1,0 +1,16 @@
+# Manhunt 2 Native PC
+
+> Manhunt 2 PS2-to-native-Windows research by Saber. Startup diagnostics and scoped progress; no playable release yet. No game files. Agent entry point: read README.md for full content and credits, AGENTS.md for working rules, and this file for the map. Hardware-test status is only what README/docs explicitly state; never claim untested builds work.
+
+## Start here
+
+- [README.md](README.md): full project description, instructions, status and credits
+- [AGENTS.md](AGENTS.md): rules for scanning/coding agents working in this repo
+- [docs/STATUS.md](docs/STATUS.md): repository path
+- [ROADMAP.md](ROADMAP.md): repository path
+- [REFERENCES.md](REFERENCES.md): repository path
+- [CHANGELOG.md](CHANGELOG.md): repository path
+
+## Optional
+
+- [GitHub repository](https://github.com/richard1222/Manhunt-2-Native-PC): source, issues and releases
