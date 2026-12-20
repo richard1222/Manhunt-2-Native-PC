@@ -98,3 +98,8 @@ THIRD_PARTY_NOTICES.md  Credits and licensing boundaries
 [PS2Recomp](https://github.com/ran-j/PS2Recomp) is the underlying open-source recompilation/runtime project used by the local investigation. Exact provenance and license boundaries are in [Third-party notices](THIRD_PARTY_NOTICES.md). The README layout takes inspiration from the owner's Xbox 360 achievement project.
 
 Original material in this repository is under [GNU GPL version 3](LICENSE). This license does not grant rights to Manhunt 2 code or assets. This is an independent project with no Rockstar Games or Sony affiliation.
+
+## Community
+
+- Discord server: https://discord.gg/kxjXMva2NG
+- Discord: unosdoppleganger
